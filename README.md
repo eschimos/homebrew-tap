@@ -1,25 +1,25 @@
-# eeschimosu/homebrew-tap
+# eschimos/homebrew-tap
 
 Official Homebrew tap for [iglustar.io](https://iglustar.io) open-source tools.
 
 ## Install
 
 ```bash
-brew tap eeschimosu/tap
+brew tap eschimos/tap
 brew install sienna
 ```
 
 Or in one command:
 
 ```bash
-brew install eeschimosu/tap/sienna
+brew install eschimos/tap/sienna
 ```
 
 ## Available Formulas
 
 | Formula | Description | Site | Source |
 |---|---|---|---|
-| `sienna` | Warm light theme (cream + terracotta) for 30 terminals, editors, and TUIs | [sienna.iglustar.io](https://sienna.iglustar.io) | [eeschimosu/sienna](https://github.com/eeschimosu/sienna) |
+| `sienna` | Warm light theme (cream + terracotta) for 30 terminals, editors, and TUIs | [sienna.iglustar.io](https://sienna.iglustar.io) | [eschimos/sienna](https://github.com/eschimos/sienna) |
 
 ## Not in the tap yet
 
@@ -27,12 +27,12 @@ These tools have no GitHub Release, so there is no tarball or app to point a for
 
 | Tool | Will be | Needs first |
 |---|---|---|
-| [linkmedic](https://github.com/eeschimosu/linkmedic) | formula `linkmedicd` | tag `v1.0.0` |
-| [lazymdm](https://github.com/eeschimosu/lazymdm) | formula `lazymdm` | tag `v2.1.0` |
-| [fleethud](https://github.com/eeschimosu/fleethud) | formula `fleethud-agent`, cask `fleethud` | tag `v0.3.0` and a notarised Mac app |
-| [localbrain](https://github.com/eeschimosu/localbrain) | formula `localbrain` | tag `v0.1.0` |
-| [aerofractal](https://github.com/eeschimosu/aerofractal) | cask `aerofractal` | tag `v1.0.0` and a notarised Mac app |
-| [FlapBoard](https://github.com/eeschimosu/FlapBoard) | cask `flapboard` | tag and a notarised Mac app |
+| [linkmedic](https://github.com/eschimos/linkmedic) | formula `linkmedicd` | tag `v1.0.0` |
+| [lazymdm](https://github.com/eschimos/lazymdm) | formula `lazymdm` | tag `v2.1.0` |
+| [fleethud](https://github.com/eschimos/fleethud) | formula `fleethud-agent`, cask `fleethud` | tag `v0.3.0` and a notarised Mac app |
+| [localbrain](https://github.com/eschimos/localbrain) | formula `localbrain` | tag `v0.1.0` |
+| [aerofractal](https://github.com/eschimos/aerofractal) | cask `aerofractal` | tag `v1.0.0` and a notarised Mac app |
+| [FlapBoard](https://github.com/eschimos/FlapBoard) | cask `flapboard` | tag and a notarised Mac app |
 
 ### Release checklist
 
