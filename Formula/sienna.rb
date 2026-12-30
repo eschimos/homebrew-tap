@@ -4,15 +4,15 @@
 # Sienna — warm light theme (cream + terracotta) for terminals, editors, TUIs, Web, iOS, and Android.
 #
 # Install:
-#   brew install eeschimosu/tap/sienna
+#   brew install eschimos/tap/sienna
 #
 class Sienna < Formula
   desc "Warm light theme (cream + terracotta) for terminals, editors and TUIs"
   homepage "https://sienna.iglustar.io"
-  url "https://github.com/eeschimosu/sienna/archive/refs/tags/v1.1.1.tar.gz"
+  url "https://github.com/eschimos/sienna/archive/refs/tags/v1.1.1.tar.gz"
   sha256 "ba2610288c380eed7b2b66e049f4db3a45c88dbd25260dcbac34b48ab97e1238"
   license "MIT"
-  head "https://github.com/eeschimosu/sienna.git", branch: "main"
+  head "https://github.com/eschimos/sienna.git", branch: "main"
 
   def install
     bin.install "bin/sienna"
